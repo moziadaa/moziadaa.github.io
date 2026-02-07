@@ -468,12 +468,10 @@ body {
 
 .title-names {
 	background-image: url('../assets/img/img1.gif');
-	background-size: cover;
+	background-size: contain;
 	background-position: center;
 	background-repeat: no-repeat;
 	padding: 240px 0px;
-	margin: -44px -25px 0px;
-	scale: 75%;
 }
 
 #time {
@@ -486,7 +484,7 @@ body {
 }
 
 .venue {
-	width: auto;
+	width: 120px;
 	height: auto;
 	background-color: #674ea7;
 	border-radius: 16px;
@@ -623,6 +621,6 @@ a {
 
 .actions {
 	display: flex;
-	font-size: 12px;
-	letter-spacing: 0pt;
+	font-size: 14px;
+	letter-spacing: 1pt;
 }

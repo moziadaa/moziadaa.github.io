@@ -93,3 +93,42 @@ console.log(
     `%cShaadi me zaroor aana!\n\n`,
     'color: yellow; background:tomato; font-size: 24pt; font-weight: bold',
 )
+
+
+function startCountdown() {
+
+    // ===== CHANGE THIS TO YOUR REAL DATE =====
+    const weddingDate = new Date("2026-03-28T14:00:00");
+  
+    function update() {
+      const now = new Date();
+      const diff = weddingDate - now;
+  
+      const el = document.getElementById("countdown");
+  
+      if (!el) return;   // safety if element not on page
+  
+      if (diff <= 0) {
+        el.innerHTML = "🎉 Today is our wedding!";
+        return;
+      }
+  
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+  
+      el.innerHTML =
+        "• " + days + " days | " +
+        hours + " hours | " +
+        minutes + " minutes | " +
+        seconds + " seconds •";
+    }
+  
+    update();
+    setInterval(update, 1000);
+  }
+  
+  // run when page loads
+  window.addEventListener("DOMContentLoaded", startCountdown);
+  
